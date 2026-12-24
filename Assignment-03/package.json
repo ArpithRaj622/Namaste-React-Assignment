@@ -1,0 +1,34 @@
+{
+  "name": "assignment-03",
+  "version": "1.0.0",
+  "description": "Namaste React Assignment-03",
+  "homepage": "https://github.com/ArpithRaj622/Namaste-React-Assignment#readme",
+  "bugs": {
+    "url": "https://github.com/ArpithRaj622/Namaste-React-Assignment/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ArpithRaj622/Namaste-React-Assignment.git"
+  },
+  "license": "ISC",
+  "author": "Arpith Raj",
+  "type": "commonjs",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@lezer/lr": "^1.4.13",
+    "parcel": "^2.16.4"
+  },
+  "allowScripts": {
+    "@parcel/watcher@2.6.0": true,
+    "@swc/core@1.16.32": true,
+    "lmdb@2.8.5": true,
+    "msgpackr-extract@3.0.7": true
+  }
+}
