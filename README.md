@@ -1,42 +1,69 @@
-Assignment-01
-    Set up all the tools in your laptop
-        ○ VS Code
-        ○ Chrome
-        ○ Extensions of Chrome
-    ● Create a new Git repo
-    ● Build your first Hello World program using,
-        ○ Using just HTML
-        ○ Using JS to manipulate the DOM
-        ○ Using React
-            ■ use CDN Links
-            ■ Create an Element
-            ■ Create nested React Elements
-            ■ Use root.render
+# Namaste React – Assignments
 
-Assignment-02
-    In your existing project
-        ● - intialize `npm` into your repo
-        ● - install `react` and `react-dom`
-        ● - remove CDN links of react
-        ● - install parcel
-        ● - ignite your app with parcel
-        ● - add scripts for “start” and “build” with parcel commands
-        ● - add `.gitignore` file
-        ● - add `browserlists`
-        ● - build a production version of your code using `parcel build`
+## Assignment 01 – Inception
 
-Assignment-03
-    ● Create a Nested header Element using React.createElement(h1,h2,h3 inside a
-    div with class “title”)
-        ○ Create the same element using JSX
-        ○ Create a functional component of the same with JSX
-        ○ Pass attributes into the tag in JSX
-        ○ Composition of Component(Add a component inside another)
-        ○ {TitleComponent} vs {<TitleComponent/>} vs
-        {<TitleComponent></TitleComponent>} in JSX
-    ● Create a Header Component from scratch using Functional Components with
-    JSX
-        ○ Add a Logo on left
-        ○ Add a search bar in middle
-        ○ Add User icon on right
-        ○ Add CSS to make it look nice
+### Setup
+- Set up all the tools on your laptop:
+  - VS Code
+  - Google Chrome
+  - Chrome Extensions
+
+### Tasks
+- Create a new Git repository.
+- Build your first Hello World program using:
+
+  **1. HTML**
+  - Create a Hello World program using HTML.
+
+  **2. JavaScript**
+  - Use JavaScript to manipulate the DOM.
+
+  **3. React**
+  - Use React CDN links.
+  - Create a React element.
+  - Create nested React elements.
+  - Use `root.render()`.
+
+---
+
+## Assignment 02 – Igniting Our App
+
+### Tasks
+- Initialize `npm` in the existing repository.
+- Install `react` and `react-dom`.
+- Remove React CDN links.
+- Install Parcel.
+- Ignite the app using Parcel.
+- Add `start` and `build` scripts with Parcel commands.
+- Add a `.gitignore` file.
+- Add `browserslist` configuration.
+- Build a production version of the app using `parcel build`.
+
+---
+
+## Assignment 03 – Laying the Foundation
+
+### Part 1: React Elements and Components
+
+- Create a nested header element using `React.createElement()`:
+  - Create `h1`, `h2`, and `h3` elements inside a `div` with the class `title`.
+- Create the same element using JSX.
+- Create a functional component using JSX.
+- Pass attributes into JSX tags.
+- Understand component composition (adding a component inside another component).
+- Understand the differences between:
+  - `{TitleComponent}`
+  - `{<TitleComponent />}`
+  - `{<TitleComponent></TitleComponent>}`
+
+### Part 2: Build a Header Component from Scratch
+
+- Create a Header Component using functional components and JSX.
+- Add a logo on the left.
+- Add a search bar in the middle.
+- Add a user icon on the right.
+- Add CSS styling to make the header look nice.
+
+---
+
+**Tech Stack:** HTML, CSS, JavaScript, React, React DOM, Parcel, JSX
